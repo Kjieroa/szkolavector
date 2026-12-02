@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1796212672 source:c:\users\admin\desktop\jk\szkola\main.cpp
+	<iostream>
+	<fstream>
+	<vector>
+	<string>
+	<algorithm>
+
